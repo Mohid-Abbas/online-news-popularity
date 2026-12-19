@@ -19,3 +19,6 @@ data/
 *.csv
 *.names
 graphs/
+
+__pycache__/
+*.py[cod]
